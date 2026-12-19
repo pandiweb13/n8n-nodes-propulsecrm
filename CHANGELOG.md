@@ -1,5 +1,10 @@
 # Changelog
 
+## [0.2.1] - 2026-12-19
+
+### Changed
+- Published from GitHub Actions with npm trusted publishing (no access token). No change to the nodes.
+
 ## [0.2.0] - 2026-12-19
 
 ### Security (security review of 19/12/2026)
