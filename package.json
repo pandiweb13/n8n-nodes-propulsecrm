@@ -18,6 +18,9 @@
     "type": "git",
     "url": "https://github.com/pandiweb13/n8n-nodes-propulsecrm.git"
   },
+  "publishConfig": {
+    "access": "public"
+  },
   "scripts": {
     "build": "n8n-node build",
     "build:watch": "tsc --watch",
