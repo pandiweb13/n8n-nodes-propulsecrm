@@ -1,5 +1,10 @@
 # Changelog
 
+## [0.2.2] - 2026-12-19
+
+### Fixed
+- Action names in the node panel use sentence case and the right article ("Get an appointment", "Create an expense", "Create a draft estimate").
+
 ## [0.2.1] - 2026-12-19
 
 ### Changed

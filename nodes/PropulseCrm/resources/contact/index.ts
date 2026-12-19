@@ -17,7 +17,7 @@ export const contactDescription: INodeProperties[] = [
 		"options": [
 			{
 				"name": "Create",
-				"action": "Create a Contact",
+				"action": "Create a contact",
 				"description": "Adds a contact to a client. It gets no access to the client portal and no welcome email.",
 				"value": "create",
 				"routing": {

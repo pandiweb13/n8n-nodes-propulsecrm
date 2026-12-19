@@ -17,7 +17,7 @@ export const ticketDescription: INodeProperties[] = [
 		"options": [
 			{
 				"name": "Create",
-				"action": "Create a Ticket",
+				"action": "Create a ticket",
 				"description": "Opens a support ticket. No email is sent to the client.",
 				"value": "create",
 				"routing": {

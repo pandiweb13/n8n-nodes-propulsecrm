@@ -17,7 +17,7 @@ export const expenseDescription: INodeProperties[] = [
 		"options": [
 			{
 				"name": "Create",
-				"action": "Create a Expense",
+				"action": "Create an expense",
 				"description": "Records an expense.",
 				"value": "create",
 				"routing": {
@@ -29,8 +29,8 @@ export const expenseDescription: INodeProperties[] = [
 			},
 			{
 				"name": "Get",
-				"action": "Get a expense",
-				"description": "Get a expense by its ID",
+				"action": "Get an expense",
+				"description": "Get an expense by its ID",
 				"value": "get",
 				"routing": {
 					"request": {

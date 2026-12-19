@@ -17,7 +17,7 @@ export const clientDescription: INodeProperties[] = [
 		"options": [
 			{
 				"name": "Create",
-				"action": "Create a Client",
+				"action": "Create a client",
 				"description": "Creates a client, with its primary contact if you give one. No email is sent.",
 				"value": "create",
 				"routing": {

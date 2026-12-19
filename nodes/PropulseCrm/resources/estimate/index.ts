@@ -17,7 +17,7 @@ export const estimateDescription: INodeProperties[] = [
 		"options": [
 			{
 				"name": "Create",
-				"action": "Create a Draft Estimate",
+				"action": "Create a draft estimate",
 				"description": "Creates an estimate as a draft. It is never sent: someone on your team reviews and sends it.",
 				"value": "create",
 				"routing": {
@@ -29,8 +29,8 @@ export const estimateDescription: INodeProperties[] = [
 			},
 			{
 				"name": "Get",
-				"action": "Get a estimate",
-				"description": "Get a estimate by its ID",
+				"action": "Get an estimate",
+				"description": "Get an estimate by its ID",
 				"value": "get",
 				"routing": {
 					"request": {
@@ -83,7 +83,7 @@ export const estimateDescription: INodeProperties[] = [
 			},
 			{
 				"name": "Update",
-				"action": "Update a estimate",
+				"action": "Update an estimate",
 				"description": "Changes a draft estimate. A sent or accepted estimate cannot be changed.",
 				"value": "update",
 				"routing": {

@@ -17,7 +17,7 @@ export const taskDescription: INodeProperties[] = [
 		"options": [
 			{
 				"name": "Create",
-				"action": "Create a Task",
+				"action": "Create a task",
 				"description": "Creates a task.",
 				"value": "create",
 				"routing": {

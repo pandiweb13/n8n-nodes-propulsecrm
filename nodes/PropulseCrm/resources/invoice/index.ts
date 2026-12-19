@@ -17,7 +17,7 @@ export const invoiceDescription: INodeProperties[] = [
 		"options": [
 			{
 				"name": "Create",
-				"action": "Create a Draft Invoice",
+				"action": "Create a draft invoice",
 				"description": "Creates an invoice as a draft. It gets its number and is sent only when someone on your team validates it.",
 				"value": "create",
 				"routing": {
@@ -29,8 +29,8 @@ export const invoiceDescription: INodeProperties[] = [
 			},
 			{
 				"name": "Get",
-				"action": "Get a invoice",
-				"description": "Get a invoice by its ID",
+				"action": "Get an invoice",
+				"description": "Get an invoice by its ID",
 				"value": "get",
 				"routing": {
 					"request": {
@@ -83,7 +83,7 @@ export const invoiceDescription: INodeProperties[] = [
 			},
 			{
 				"name": "Update",
-				"action": "Update a invoice",
+				"action": "Update an invoice",
 				"description": "Changes a draft invoice. An issued invoice cannot be changed.",
 				"value": "update",
 				"routing": {

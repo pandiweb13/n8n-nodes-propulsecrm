@@ -17,7 +17,7 @@ export const leadDescription: INodeProperties[] = [
 		"options": [
 			{
 				"name": "Create",
-				"action": "Create a Lead",
+				"action": "Create a lead",
 				"description": "Creates a lead.",
 				"value": "create",
 				"routing": {

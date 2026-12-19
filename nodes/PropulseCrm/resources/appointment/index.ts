@@ -17,8 +17,8 @@ export const appointmentDescription: INodeProperties[] = [
 		"options": [
 			{
 				"name": "Get",
-				"action": "Get a appointment",
-				"description": "Get a appointment by its ID",
+				"action": "Get an appointment",
+				"description": "Get an appointment by its ID",
 				"value": "get",
 				"routing": {
 					"request": {
