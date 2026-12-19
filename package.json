@@ -1,6 +1,6 @@
 {
   "name": "n8n-nodes-propulsecrm",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "n8n community node for PropulseCRM, the French all-in-one CRM for small businesses",
   "license": "MIT",
   "homepage": "https://www.propulsecrm.fr",
@@ -38,7 +38,8 @@
       "dist/credentials/PropulseCrmApi.credentials.js"
     ],
     "nodes": [
-      "dist/nodes/PropulseCrm/PropulseCrm.node.js"
+      "dist/nodes/PropulseCrm/PropulseCrm.node.js",
+      "dist/nodes/PropulseCrmTrigger/PropulseCrmTrigger.node.js"
     ]
   },
   "devDependencies": {

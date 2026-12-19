@@ -8,6 +8,7 @@ PropulseCRM is a French all-in-one CRM for freelancers and small businesses.
 
 [Installation](#installation)
 [Operations](#operations)
+[Trigger](#trigger)
 [Credentials](#credentials)
 [Compatibility](#compatibility)
 [Usage](#usage)
@@ -31,6 +32,34 @@ Follow the [installation guide](https://docs.n8n.io/integrations/community-nodes
 - **Connection**: get the company name, permissions and monthly limit
 
 Nothing can be deleted, and no email is ever sent to your clients from n8n.
+
+## Trigger
+
+The **PropulseCRM Trigger** node starts a workflow when something happens in PropulseCRM:
+
+- **Clients**: Client Created, Lead Created
+- **Sales**: Estimate Sent, Estimate Accepted, Estimate Declined, Invoice Created (issued, never for a draft), Invoice Sent, Invoice Paid,
+  Invoice Overdue, Payment Received
+- **Work**: Task Completed, Ticket Created, Appointment Booked
+
+The node subscribes when you activate the workflow and unsubscribes when you deactivate it. The connection needs permission to read the
+related records (for example invoices for Invoice Paid).
+
+Each event is signed by PropulseCRM. The node checks the signature and refuses requests that are not signed, are older than 5 minutes or
+were already received (the check uses the event `id` inside the signed body, so a replayed request is ignored even if its
+`X-PropulseCRM-Delivery` header was changed). Your n8n server must be reachable from the internet over https.
+
+Good to know:
+
+- Events that happen while the workflow is inactive are not sent later. Reactivating creates a new subscription.
+- The subscription secret is kept in the workflow's static data, like other n8n triggers: anyone who can open or export the workflow can
+  read it. If in doubt, deactivate and activate the workflow again: a new secret is created and the old one stops working.
+- If the subscription is removed in PropulseCRM (access revoked, "Disconnect"), the node is not told: deactivate and activate the workflow
+  again. A workflow imported with the static data of another one does not remove the other workflow's subscription.
+- In queue mode with several webhook processes, two copies of the same event arriving at exactly the same time on two processes can both
+  start the workflow (within one process they cannot).
+
+The output is the event: `id`, `type`, `created_at`, `origin` and `data` (the record, as returned by the PropulseCRM node).
 
 ## Credentials
 

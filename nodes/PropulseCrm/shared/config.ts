@@ -1,7 +1,7 @@
 // Single place for the PropulseCRM addresses. They are public and contain no secret.
 // Never publish the package with test hosts: scripts/check-release.mjs stops the release.
-export const APP_ORIGIN = 'https://devapp.propulsecrm.fr';
-export const API_ORIGIN = 'https://api-preprod.propulsecrm.fr';
+export const APP_ORIGIN = 'https://app.propulsecrm.fr';
+export const API_ORIGIN = 'https://api.propulsecrm.fr';
 
 export const API_BASE_URL = `${API_ORIGIN}/connect/v1`;
 
